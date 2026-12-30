@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "davinci-resolve": {
+      "command": "/Applications/DaVinci Resolve/DaVinci Resolve.app/Contents/Applications/ResolveMCP"
+    },
+    "higgsfield": {
+      "type": "http",
+      "url": "https://mcp.higgsfield.ai/mcp"
+    },
+    "remocn": {
+      "type": "http",
+      "url": "https://remocn.dev/mcp"
+    },
+    "snapcn": {
+      "command": "/Users/youwen/Projects/videoclaw/bin/snapcn-mcp"
+    }
+  }
+}

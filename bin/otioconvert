@@ -1,0 +1,4 @@
+#!/bin/zsh
+set -euo pipefail
+ROOT="/Users/youwen/Projects/videoclaw"
+exec "${ROOT}/.venv/bin/otioconvert" "$@"

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "remocn": {
+      "type": "http",
+      "url": "https://remocn.dev/mcp"
+    },
+    "snapcn": {
+      "command": "/Users/youwen/Projects/videoclaw/bin/snapcn-mcp"
+    }
+  }
+}

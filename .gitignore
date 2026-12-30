@@ -1,0 +1,15 @@
+.DS_Store
+.env
+.env.*
+.venv/
+**/node_modules/
+**/__pycache__/
+*.pyc
+
+# Local renders and generated media stay on disk.
+out/*
+!out/.gitkeep
+media/*
+!media/.gitkeep
+remotion/out/
+remotion/dist/

@@ -1,0 +1,12 @@
+#!/bin/zsh
+# Launch the snapcn MCP server with the Pro key from the environment.
+# Get a key at https://snapcn.dev/account and export SNAPCN_API_KEY.
+
+set -euo pipefail
+
+if [[ -z "${SNAPCN_API_KEY:-}" ]]; then
+  echo "SNAPCN_API_KEY is not set. Copy a snapcn Pro key from https://snapcn.dev/account, export SNAPCN_API_KEY, and restart the MCP client." >&2
+  exit 1
+fi
+
+exec npx -y @snapcn/mcp@latest "SNAPCN_API_KEY=${SNAPCN_API_KEY}"
